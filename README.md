@@ -22,7 +22,7 @@ Tienen cráneo
 
 ### Aves
 
-Aves es una clase de **animales** vertebrados <u>homeotermos</u> con los miembros anteriores transformados en ~~alas~~, el cuerpo cubierto de __plumas__ y un <u>**pico**</u> córneo sin dientes.
+Aves es una clase de **animales** vertebrados <u>homeotermos</u> con los miembros anteriores transformados en ~~alas~~, el cuerpo cubierto de *plumas* y un <u>**pico**</u> córneo sin dientes.
 
 ### Anfibios
 
